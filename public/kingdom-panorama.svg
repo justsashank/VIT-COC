@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Illustrated medieval kingdom panorama">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9DBFD1"/>
+      <stop offset=".58" stop-color="#D7E1D6"/>
+      <stop offset="1" stop-color="#E9DFC1"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#789C72"/>
+      <stop offset="1" stop-color="#4E7548"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#91A867"/>
+      <stop offset="1" stop-color="#607C4C"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <circle cx="1470" cy="170" r="72" fill="#FFF2C2" opacity=".72" filter="url(#soft)"/>
+  <g fill="#EEF3EE" opacity=".7">
+    <ellipse cx="300" cy="155" rx="150" ry="30"/>
+    <ellipse cx="430" cy="178" rx="120" ry="24"/>
+    <ellipse cx="1120" cy="210" rx="180" ry="35"/>
+  </g>
+  <path d="M0 510L250 345l175 95 210-170 180 154 220-205 250 223 210-132 425 226v554H0z" fill="#8AA0A1"/>
+  <path d="M0 560l280-170 180 112 210-185 205 174 235-155 210 176 220-115 380 180v513H0z" fill="url(#hill)" opacity=".94"/>
+  <path d="M0 660c260-70 510-30 720-90 270-78 470-20 720-78 180-42 330-24 480 20v568H0z" fill="url(#field)"/>
+  <g opacity=".56" fill="#355A3B">
+    <circle cx="80" cy="710" r="48"/><circle cx="135" cy="730" r="58"/><circle cx="180" cy="710" r="42"/>
+    <circle cx="1680" cy="700" r="60"/><circle cx="1745" cy="720" r="72"/><circle cx="1825" cy="705" r="48"/>
+  </g>
+  <g fill="#355A3B">
+    <path d="M70 790h16v120H70z"/><path d="M78 650l70 160H8z"/>
+    <path d="M1700 790h18v130h-18z"/><path d="M1710 640l78 180h-156z"/>
+  </g>
+  <g transform="translate(1180 500)">
+    <path d="M0 250h430v170H0z" fill="#A88A61"/>
+    <path d="M20 250V105h390v145z" fill="#C0A275"/>
+    <path d="M45 105V35h95v215H45zM290 35h95v215h-95z" fill="#B29A72"/>
+    <path d="M45 35l48-58 47 58zM290 35l48-58 47 58z" fill="#6F604B"/>
+    <path d="M140 250V85h150v165z" fill="#E0C999"/>
+    <path d="M168 250V125h94v125z" fill="#5D4A38"/>
+    <path d="M192 125l22-50 24 50z" fill="#7A5D41"/>
+    <g fill="#4D5F58">
+      <rect x="68" y="145" width="38" height="54" rx="19"/>
+      <rect x="324" y="145" width="38" height="54" rx="19"/>
+      <rect x="170" y="65" width="24" height="40" rx="12"/>
+      <rect x="236" y="65" width="24" height="40" rx="12"/>
+    </g>
+  </g>
+  <path d="M820 1080c120-200 265-260 420-300 80-20 145-50 195-82" fill="none" stroke="#CBB98D" stroke-width="74" opacity=".72"/>
+  <path d="M820 1080c120-200 265-260 420-300 80-20 145-50 195-82" fill="none" stroke="#A99369" stroke-width="8" opacity=".55"/>
+</svg>

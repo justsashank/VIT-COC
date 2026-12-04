@@ -1,0 +1,6 @@
+{
+  "name": "WAR COUNCIL",
+  "description": "Ten AI generals argue over your attack before you risk it. Multi-agent strategy war room for scouting bases, debating battle plans, verifying upgrades, and guiding live raids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

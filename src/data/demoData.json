@@ -1,0 +1,299 @@
+{
+  "label": "DEMO: SAMPLE DATA. All values are fictional.",
+  "knowledgeBase": [
+    {
+      "id": "demo-dragon",
+      "category": "troops",
+      "name": "Dragon",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "housingSpace": 20 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-balloon",
+      "category": "troops",
+      "name": "Balloon",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "housingSpace": 5 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-wizard",
+      "category": "troops",
+      "name": "Wizard",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "housingSpace": 4 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-archer",
+      "category": "troops",
+      "name": "Archer",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "housingSpace": 1 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-rage",
+      "category": "spells",
+      "name": "Rage Spell",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "spellSpace": 2 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-freeze",
+      "category": "spells",
+      "name": "Freeze Spell",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "spellSpace": 1 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-scatter",
+      "category": "defences",
+      "name": "Scattershot",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "demoThreat": "high" },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-inferno",
+      "category": "defences",
+      "name": "Inferno Tower",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "demoThreat": "high" },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-air",
+      "category": "defences",
+      "name": "Air Defense",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "demoThreat": "high" },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-capacity",
+      "category": "capacities",
+      "name": "Demo capacities",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "army": 200, "spells": 9 },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-war-hero",
+      "category": "war rules",
+      "name": "Demo hero rule",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "upgradingHeroUsableInWar": false },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    },
+    {
+      "id": "demo-funnel",
+      "category": "strategies",
+      "name": "Demo funnel rule",
+      "aliases": [],
+      "tags": ["demo"],
+      "facts": { "advice": "Clear both edges before sending the main army" },
+      "appliesTo": "demo",
+      "source": "FICTIONAL DEMO SAMPLE",
+      "gameVersion": "demo",
+      "lastChecked": "2026-12-04",
+      "status": "Confirmed",
+      "demoOnly": true
+    }
+  ],
+  "base": {
+    "description": "Draw an original top-down base from these markers",
+    "markers": [
+      { "id": "m1", "type": "Scattershot", "x": 0.38, "y": 0.42, "confidence": "Estimated" },
+      { "id": "m2", "type": "Scattershot", "x": 0.63, "y": 0.57, "confidence": "Estimated" },
+      { "id": "m3", "type": "Inferno Tower", "x": 0.47, "y": 0.5, "confidence": "Estimated" },
+      { "id": "m4", "type": "Inferno Tower", "x": 0.55, "y": 0.45, "confidence": "Estimated" },
+      { "id": "m5", "type": "Air Defense", "x": 0.3, "y": 0.68, "confidence": "Estimated" },
+      { "id": "m6", "type": "Air Defense", "x": 0.7, "y": 0.66, "confidence": "Estimated" },
+      { "id": "m7", "type": "Air Defense", "x": 0.5, "y": 0.28, "confidence": "Estimated" },
+      { "id": "m8", "type": "Clan Castle range", "x": 0.52, "y": 0.52, "confidence": "Estimated" }
+    ],
+    "scoutError": { "markerId": "m5", "wrongX": 0.36, "wrongY": 0.62 }
+  },
+  "player": {
+    "townHall": "demo",
+    "units": {
+      "dragon": { "name": "Dragon", "level": 7 },
+      "balloon": { "name": "Balloon", "level": 7 },
+      "wizard": { "name": "Wizard", "level": 8 },
+      "archer": { "name": "Archer", "level": 9 }
+    },
+    "spells": {
+      "rage": { "name": "Rage Spell", "level": 5 },
+      "freeze": { "name": "Freeze Spell", "level": 5 }
+    },
+    "heroes": [
+      { "name": "Barbarian King", "level": 60 },
+      { "name": "Archer Queen", "level": 60 },
+      { "name": "Grand Warden", "level": 40 }
+    ]
+  },
+  "plans": {
+    "rejected": {
+      "entry": "south",
+      "army": [
+        { "unit": "dragon", "count": 6, "level": 7 },
+        { "unit": "balloon", "count": 10, "level": 7 },
+        { "unit": "wizard", "count": 5, "level": 8 },
+        { "unit": "archer", "count": 10, "level": 9 }
+      ],
+      "spells": [
+        { "unit": "rage", "count": 3, "level": 5 },
+        { "unit": "freeze", "count": 3, "level": 5 }
+      ],
+      "path": [[0.5, 0.95], [0.5, 0.7], [0.5, 0.5]],
+      "criticReason": "East edge is not cleared, so the main army may drift away from the core."
+    },
+    "revisedWithError": {
+      "entry": "south",
+      "army": [
+        { "unit": "dragon", "count": 6, "level": 8 },
+        { "unit": "balloon", "count": 10, "level": 7 },
+        { "unit": "wizard", "count": 5, "level": 8 },
+        { "unit": "archer", "count": 10, "level": 9 }
+      ],
+      "spells": [
+        { "unit": "rage", "count": 3, "level": 5 },
+        { "unit": "freeze", "count": 3, "level": 5 }
+      ],
+      "reviewerCatch": "Plan says Dragon level 8. Player has level 7."
+    },
+    "approved": {
+      "entry": "south",
+      "army": [
+        { "unit": "dragon", "count": 6, "level": 7 },
+        { "unit": "balloon", "count": 10, "level": 7 },
+        { "unit": "wizard", "count": 5, "level": 8 },
+        { "unit": "archer", "count": 10, "level": 9 }
+      ],
+      "spells": [
+        { "unit": "rage", "count": 3, "level": 5 },
+        { "unit": "freeze", "count": 3, "level": 5 }
+      ],
+      "paths": {
+        "westFunnel": [[0.2, 0.95], [0.25, 0.75]],
+        "eastFunnel": [[0.8, 0.95], [0.75, 0.75]],
+        "main": [[0.5, 0.95], [0.5, 0.7], [0.5, 0.5], [0.5, 0.3]]
+      },
+      "callouts": [
+        { "t": 0, "say": "Clear both edges" },
+        { "t": 20, "say": "Send the main army" },
+        { "t": 45, "say": "Rage near the core" },
+        { "t": 60, "say": "Freeze the Inferno Towers" }
+      ],
+      "emergencies": {
+        "Funnel Failed": "Hold remaining units and clear the open edge.",
+        "Hero in Danger": "Use the hero ability now.",
+        "Troops Drifting": "Rage the group still heading to the core.",
+        "Time Running Low": "Deploy all remaining units."
+      }
+    }
+  },
+  "village": {
+    "now": "2026-12-04T16:00:00+05:30",
+    "builders": [
+      { "id": 1, "freeInHours": 3 },
+      { "id": 2, "freeInHours": 3 },
+      { "id": 3, "freeInHours": 30 }
+    ],
+    "laboratory": { "status": "idle" },
+    "heroHall": "available",
+    "blacksmith": { "ore": 500, "cap": 1000 },
+    "magicItems": ["Sample Builder Item"],
+    "storage": {
+      "gold": { "current": 9500000, "cap": 10000000 },
+      "elixir": { "current": 4000000, "cap": 10000000 }
+    },
+    "clanWarLeagueStarts": "2026-12-05T16:00:00+05:30",
+    "unsafeUpgrade": {
+      "name": "Archer Queen",
+      "days": 7,
+      "reason": "Unavailable on war day under the demo rule"
+    },
+    "approvedSchedule": [
+      { "task": "Laboratory: Dragon research", "startInHours": 0, "durationHours": 96 },
+      { "task": "Builder 1: Air Defense", "startInHours": 3, "durationHours": 72 },
+      { "task": "Builder 2: Gold Storage", "startInHours": 3, "durationHours": 48 },
+      {
+        "task": "Archer Queen upgrade",
+        "startInHours": 240,
+        "durationHours": 168,
+        "note": "Placed after the demo war league"
+      }
+    ]
+  }
+}
